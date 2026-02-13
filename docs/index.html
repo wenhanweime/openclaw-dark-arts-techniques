@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpenClaw Dark Arts Techniques</title>
+  <style>
+    :root{--bg:#0b1020;--card:#131a2e;--text:#e7ecff;--muted:#9fb0e0;--accent:#7aa2ff}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#0b1020,#0e1428);color:var(--text)}
+    .wrap{max-width:920px;margin:0 auto;padding:28px}
+    .hero{background:var(--card);border:1px solid #253056;border-radius:16px;padding:22px 24px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    h1{margin:0 0 8px;font-size:30px} h2{margin:26px 0 10px;font-size:22px} p,li{line-height:1.65;color:var(--muted)}
+    .tag{display:inline-block;background:#1b2650;border:1px solid #304089;color:#b9c8ff;padding:4px 10px;border-radius:999px;font-size:12px;margin-right:8px}
+    .card{background:var(--card);border:1px solid #253056;border-radius:14px;padding:16px 18px;margin-top:14px}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    code{background:#1a2244;padding:2px 6px;border-radius:6px;color:#c9d5ff}
+    footer{margin:26px 0 10px;color:#7f90c5;font-size:13px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>OpenClaw Dark Arts Techniques</h1>
+      <p>A practical field guide for running OpenClaw with higher stability, lower friction, and production-like habits.</p>
+      <span class="tag">OpenClaw</span><span class="tag">Automation</span><span class="tag">GitHub Pages</span>
+    </section>
+
+    <section class="card">
+      <h2>1) Browser Automation That Actually Holds</h2>
+      <ul>
+        <li>Use the managed <code>openclaw</code> browser profile by default for deterministic runs.</li>
+        <li>For each page stage: snapshot refs first, then click/type by ref only.</li>
+        <li>After navigate, submit, popup handling, or major DOM change: take a fresh snapshot before next action.</li>
+        <li>Prefer waiting on load state or target URL before interacting.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2) Hook-Driven Automation</h2>
+      <ul>
+        <li>Enable bundled hooks like session-memory and command-logger for continuity + auditability.</li>
+        <li>Create custom hooks in workspace or managed hook directories for command and lifecycle triggers.</li>
+        <li>Use hooks for predictable side-effects: writing notes, logging events, and light automations.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3) Model Strategy</h2>
+      <ul>
+        <li>Set a clear primary model, then define ordered fallbacks.</li>
+        <li>Maintain a known model allowlist so overrides don’t silently fail.</li>
+        <li>Use aliases for fast switching and lower operator error.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4) Operations & Security</h2>
+      <ul>
+        <li>Treat all inbound external content as untrusted.</li>
+        <li>Use least-exposure defaults for channel DM policies and allowlists.</li>
+        <li>Automate periodic checks with heartbeat and cron based on precision needs.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://docs.openclaw.ai" target="_blank">OpenClaw Docs</a></li>
+        <li><a href="https://docs.openclaw.ai/tools/browser" target="_blank">Browser Tool Docs</a></li>
+        <li><a href="https://docs.openclaw.ai/automation/hooks" target="_blank">Hooks Docs</a></li>
+        <li><a href="https://docs.openclaw.ai/concepts/models" target="_blank">Models Docs</a></li>
+        <li><a href="https://github.com/openclaw/openclaw" target="_blank">OpenClaw GitHub Repo</a></li>
+      </ul>
+    </section>
+
+    <footer>Built for sharing practical OpenClaw usage patterns. Keep iterating.</footer>
+  </main>
+</body>
+</html>
