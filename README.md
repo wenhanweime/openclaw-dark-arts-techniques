@@ -1,29 +1,22 @@
-# OpenClaw Dark Arts Techniques
+# OpenClaw 邪修技巧（中文）
 
-A curated collection of practical OpenClaw techniques, patterns, and deployment tips.
+这是一个中文化的 OpenClaw 实战技巧仓库，目标是：**更稳、更快、更少打断用户**。
 
-## What this repo includes
+## 仓库结构
 
-- `docs/index.html` — public static website version (for GitHub Pages)
-- `README.md` — repository overview
+- `README.md`：项目说明（中文）
+- `docs/index.html`：可公开访问的静态网页（GitHub Pages）
 
-## Topics covered
+## 内容方向
 
-- Browser automation stability (snapshot-ref workflow)
-- Hooks and event-driven automation
-- Model selection and failover strategy
-- Security defaults and safe operations
-- Operational habits for long-running assistants
+- 浏览器自动化稳定性（snapshot/ref 工作流）
+- Hooks 事件驱动自动化
+- 模型选择与回退策略
+- 安全边界与长期运行实践
+- 来自 X.com 的社区技巧（已筛选）
 
-## Publish as GitHub Pages
+## 访问方式
 
-After pushing to GitHub:
+启用 GitHub Pages 后访问：
 
-1. Go to **Settings → Pages**
-2. Source: **Deploy from a branch**
-3. Branch: **main**, folder: **/docs**
-4. Save
-
-Your site will be available at:
-
-`https://<your-username>.github.io/openclaw-dark-arts-techniques/`
+`https://wenhanweime.github.io/openclaw-dark-arts-techniques/`
